@@ -57355,7 +57355,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8e2d0b45faf045b47b2dea7e98058942, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ZonaCambioEscena1
-  escenaDestino: Escenario3_Ciudad
+  escenaDestino: Escenario5_Refugio
 --- !u!65 &993231194
 BoxCollider:
   m_ObjectHideFlags: 0
